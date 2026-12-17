@@ -1,0 +1,4 @@
+WHO   - victim IP / MAC / hostname / user:
+WHAT  - suspicious domains, files, hashes:
+WHEN  - first and last suspicious packet (UTC):
+HOW   - infection chain:

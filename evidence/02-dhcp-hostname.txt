@@ -1,0 +1,6 @@
+# DHCP: client MAC and host name
+frame.time_utc,dhcp.hw.mac_addr,dhcp.option.hostname,dhcp.option.requested_ip_address
+"2026-10-01T19:27:27.354882000Z","00:22:fb:ec:7e:e7,00:22:fb:ec:7e:e7","DESKTOP-4VGYQX7",
+"2026-10-01T19:27:27.355538000Z","00:22:fb:ec:7e:e7",,
+"2026-10-01T19:27:27.356899000Z","00:22:fb:ec:7e:e7,00:22:fb:ec:7e:e7","DESKTOP-4VGYQX7","10.10.1.128"
+"2026-10-01T19:27:27.357922000Z","00:22:fb:ec:7e:e7",,

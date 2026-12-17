@@ -1,0 +1,80 @@
+# HTTP requests (time UTC, source, destination, host, URI)
+frame.time_utc,ip.src,ip.dst,http.host,http.request.uri
+"2026-10-01T19:27:27.800770000Z","10.10.1.128","23.219.87.72","www.msftconnecttest.com","/connecttest.txt"
+"2026-10-01T19:28:04.106732000Z","10.10.1.128","150.171.29.11","edge.microsoft.com","/browsernetworktime/time/1/current?cup2key=2:O8RYa-06I_3i7skWhHQ_AOmcesBjj_7ZBdPr_gSHFNw&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+"2026-10-01T19:29:00.304308000Z","10.10.1.128","35.170.55.9","holtandberyl.com","/prw"
+"2026-10-01T19:29:01.737924000Z","10.10.1.128","35.170.55.9","holtandberyl.com","/crv"
+"2026-10-01T19:29:02.258994000Z","10.10.1.128","184.29.91.124","x2.c.lencr.org","/"
+"2026-10-01T19:29:02.394821000Z","10.10.1.128","23.201.96.193","ye.c.lencr.org","/"
+"2026-10-01T19:29:02.544006000Z","10.10.1.128","104.18.20.213","ye2.c.lencr.org","/42.crl"
+"2026-10-01T19:30:29.475486000Z","10.10.1.128","23.11.33.159","ocsp.digicert.com","/MFEwTzBNMEswSTAJBgUrDgMCGgUABBQ50otx%2Fh0Ztl%2Bz8SiPI7wEWVxDlQQUTiJUIBiV5uNu5g%2F6%2BrkS7QYXjzkCEAsMayxGaRewR3PGR9SvwMg%3D"
+"2026-10-01T19:30:29.645183000Z","10.10.1.128","204.79.197.203","oneocsp.microsoft.com","/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D"
+"2026-10-01T19:30:36.806810000Z","10.10.1.128","107.175.82.242","107.175.82.242:9000","/wilow/runner_ilove.exe"
+"2026-10-01T19:31:04.645831000Z","10.10.1.128","172.64.149.23","crt.sectigo.com","/SectigoPublicCodeSigningRootR46.p7c"
+"2026-10-01T19:39:50.643450000Z","10.10.1.128","23.213.232.136","acroipm2.adobe.com","/assets/Owner/arm/ProcessMAU.txt"
+"2026-10-01T19:40:53.293478000Z","10.10.1.128","184.29.91.124","x1.c.lencr.org","/"
+"2026-10-01T19:40:53.578136000Z","10.10.1.128","23.201.96.205","yr.c.lencr.org","/"
+"2026-10-01T19:41:20.802454000Z","10.10.1.128","199.232.214.172","ctldl.windowsupdate.com","/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?46aaf5d89671b3f2"
+"2026-10-01T19:56:15.015486000Z","10.10.1.128","199.232.214.172","ctldl.windowsupdate.com","/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?e490687ed75f9e75"
+
+# TLS server names (SNI): count, destination IP, server name
+   6 142.250.26.94	fonts.gstatic.com
+   5 150.171.30.11	edge.microsoft.com
+   4 52.123.250.8	ecs.office.com
+   4 23.201.96.192	www.bing.com
+   3 20.190.157.14	login.microsoftonline.com
+   3 142.251.116.95	ogads-pa.clients6.google.com
+   2 57.154.63.210	settings-win.data.microsoft.com
+   2 52.110.6.55	odc.officeapps.live.com
+   2 48.211.4.16	settings-win.data.microsoft.com
+   2 40.126.29.22	amd-keyid-578c545f796951421221a4a578acdb5f682f89c8-v2.microsoftaik.azure.net
+   2 40.126.29.21	amd-keyid-578c545f796951421221a4a578acdb5f682f89c8.microsoftaik.azure.net
+   2 35.170.55.9	holtandberyl.com
+   2 23.60.175.89	assets.adobedtm.com
+   2 173.194.208.97	www.googletagmanager.com
+   2 172.253.156.138	play.google.com
+   2 172.253.135.84	accounts.google.com
+   2 150.171.22.17	config.edge.skype.com
+   2 142.251.186.157	ep1.adtrafficquality.google
+   2 104.208.203.90	client.wns.windows.com
+   1 8.8.4.4	dns.google
+   1 57.150.53.97	vsblobprodscussu5shard51.blob.core.windows.net
+   1 54.201.5.185	www.ars-soar.com
+   1 52.168.117.169	mobile.events.data.microsoft.com
+   1 51.132.193.111	v10.events.data.microsoft.com
+   1 44.203.10.190	sorrelapse.best
+   1 40.84.97.4	settings-win.data.microsoft.com
+   1 40.126.29.2	amd-keyid-f21ad0f8e8a306e9cbcd387e86726317dbc1beb9-v2.microsoftaik.azure.net
+   1 40.126.29.0	amd-keyid-f21ad0f8e8a306e9cbcd387e86726317dbc1beb9.microsoftaik.azure.net
+   1 4.247.188.233	settings-win.data.microsoft.com
+   1 4.150.223.113	v20.events.data.microsoft.com
+   1 4.150.223.112	v20.events.data.microsoft.com
+   1 4.150.223.112	v10.events.data.microsoft.com
+   1 23.213.232.136	acroipm2.adobe.com
+   1 23.201.96.190	www.bing.com
+   1 204.79.197.219	msdl.microsoft.com
+   1 20.52.64.206	v20.events.data.microsoft.com
+   1 20.52.64.206	v10.events.data.microsoft.com
+   1 20.190.135.17	login.live.com
+   1 20.190.135.16	login.live.com
+   1 20.184.175.8	v20.events.data.microsoft.com
+   1 20.184.175.8	v10.events.data.microsoft.com
+   1 20.184.175.17	mobile.events.data.microsoft.com
+   1 192.178.220.157	googleads.g.doubleclick.net
+   1 173.194.208.95	ajax.googleapis.com
+   1 173.194.208.155	www.googleadservices.com
+   1 173.194.208.100	lh3.google.com
+   1 172.253.156.132	lh3.googleusercontent.com
+   1 172.253.135.101	encrypted-tbn0.gstatic.com
+   1 172.217.72.94	www.gstatic.com
+   1 172.217.117.4	jnn-pa.googleapis.com
+   1 150.171.29.11	edge.microsoft.com
+   1 150.171.110.177	edge-consumer-static.azureedge.net
+   1 142.251.157.4	www.youtube.com
+   1 142.251.156.4	www.youtube.com
+   1 142.251.151.119	www.google.com
+   1 142.251.150.119	www.google.com
+   1 142.251.116.95	fonts.googleapis.com
+   1 142.251.116.149	static.doubleclick.net
+   1 142.250.114.138	ogs.google.com
+   1 142.250.113.132	ep2.adtrafficquality.google

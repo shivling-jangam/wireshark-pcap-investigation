@@ -1,0 +1,47 @@
+{
+  "case": {
+    "title": "Network Traffic Analysis: 2026-10-01 Natureforce",
+    "source": "malware-traffic-analysis.net exercise: 2026-10-01 Natureforce",
+    "analyst": "SHIVLING JANGAM",
+    "verdict": "Malicious",
+    "severity": "High"
+  },
+  "who": {
+    "Victim IP": "10.10.1.128 (auto-detected: private host with the most traffic to public IPs; verify)",
+    "MAC address": "00:22:fb:ec:7e:e7,00:22:fb:ec:7e:e7 (2 DHCP packet(s)), 00:22:fb:ec:7e:e7 (2 DHCP packet(s))",
+    "Hostname": "DESKTOP-4VGYQX7",
+    "User account": "bdiaz"
+  },
+  "what": "Suspicious domain / IP selected by analyst: THE-DOMAIN[.]com / 1[.]2[.]3[.]4. Files requested: none found for the selected destination in the HTTP evidence. File hashes: not computed (files were not exported, for safe handling). Other behavior: 0 TLS connection(s) and 0 DNS lookup(s) involving the selected destination.",
+  "when": "Capture ran from not recorded UTC to not recorded UTC. A suspicious destination has not been selected in the report yet.",
+  "how": "10.10.1.128 was identified as the busiest private host talking to public addresses.",
+  "timeline": [
+    {
+      "time_utc": "not recorded UTC",
+      "event": "Capture starts",
+      "evidence": "00-capture-info.txt"
+    },
+    {
+      "time_utc": "not recorded UTC",
+      "event": "Capture ends",
+      "evidence": "00-capture-info.txt"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "Domain",
+      "value": "THE-DOMAIN[.]com",
+      "context": "Selected as suspicious by analyst"
+    },
+    {
+      "type": "IP",
+      "value": "1[.]2[.]3[.]4",
+      "context": "Server contacted by victim"
+    },
+    {
+      "type": "SHA256 (pcap)",
+      "value": "287d6dee90cfef71f98a97c42e30444608de2cf59d2f7392a0a6df8dbbc8274b",
+      "context": "Hash of the analysed capture file"
+    }
+  ]
+}

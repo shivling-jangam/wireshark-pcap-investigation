@@ -1,0 +1,11 @@
+# Capture file info
+# File: 2026-10-01-traffic-analysis-exercise.pcap
+File name:           /Users/admin/Documents/pcap-lab/2026-10-01-traffic-analysis-exercise.pcap
+Number of packets:   42 k
+Capture duration:    2431.623149 seconds
+Earliest packet time: 2026-10-02 00:57:27.354882
+Latest packet time:   2026-10-02 01:37:58.978031
+Average packet size: 850.84 bytes
+
+# SHA256 of pcap
+287d6dee90cfef71f98a97c42e30444608de2cf59d2f7392a0a6df8dbbc8274b  /Users/admin/Documents/pcap-lab/2026-10-01-traffic-analysis-exercise.pcap

@@ -1,0 +1,120 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Report</title><style>
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 800px; margin: 40px auto; line-height: 1.5; color: #222; }
+h1 { border-bottom: 2px solid #333; padding-bottom: 6px; }
+h2 { margin-top: 28px; color: #1a3a6b; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+th, td { border: 1px solid #999; padding: 6px 10px; text-align: left; font-size: 14px; word-break: break-word; }
+th { background: #eee; }
+code, pre { background: #f4f4f4; padding: 2px 5px; font-size: 13px; }
+</style></head><body><h1>Network Traffic Analysis: 2026-10-01 Natureforce</h1>
+<h2>1. Summary</h2>
+<p>Analysis of 2026-10-01-traffic-analysis-exercise.pcap (42 k packets, not recorded to not recorded UTC) points to host 10.10.1.128 as the likely infected computer. It communicated with the suspicious destination the-domain[.]com / 1[.]2[.]3[.]4. Verdict: malicious.</p>
+<h2>2. Scope and sources</h2>
+<ul>
+<li>Exercise: 2026-10-01 Natureforce, malware-traffic-analysis.net</li>
+<li>Capture file: 2026-10-01-traffic-analysis-exercise.pcap</li>
+<li>Tools: TShark (Wireshark) 5.0.1 (v5.0.1-0-ga9589dc5ca5d), VirusTotal, AbuseIPDB</li>
+<li>Analyst: SHIVLING JANGAM</li>
+<li>Report date: 2026-12-17</li>
+</ul>
+<h2>3. Who</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Victim IP</td>
+<td>10.10.1.128 (auto-detected: private host with the most traffic to public IPs; verify)</td>
+</tr>
+<tr>
+<td>MAC address</td>
+<td>00:22:fb:ec:7e:e7,00:22:fb:ec:7e:e7 (2 DHCP packet(s)), 00:22:fb:ec:7e:e7 (2 DHCP packet(s))</td>
+</tr>
+<tr>
+<td>Hostname</td>
+<td>DESKTOP-4VGYQX7</td>
+</tr>
+<tr>
+<td>User account</td>
+<td>bdiaz</td>
+</tr>
+</tbody>
+</table>
+<h2>4. What</h2>
+<ul>
+<li>Suspicious domain / IP selected by analyst: the-domain[.]com / 1[.]2[.]3[.]4</li>
+<li>Files requested: none found for the selected destination in the HTTP evidence</li>
+<li>File hashes: not computed (files were not exported, for safe handling)</li>
+<li>Other behavior: 0 TLS connection(s) and 0 DNS lookup(s) involving the selected destination</li>
+</ul>
+<h2>5. When</h2>
+<table>
+<thead>
+<tr>
+<th>Time (UTC)</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>not recorded UTC</td>
+<td>Capture starts</td>
+</tr>
+<tr>
+<td>not recorded UTC</td>
+<td>Capture ends</td>
+</tr>
+</tbody>
+</table>
+<h2>6. How</h2>
+<ol>
+<li>10.10.1.128 was identified as the busiest private host talking to public addresses.</li>
+</ol>
+<h2>7. IOCs (defanged)</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Value</th>
+<th>Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain</td>
+<td>the-domain[.]com</td>
+<td>Selected as suspicious by analyst</td>
+</tr>
+<tr>
+<td>IP</td>
+<td>1[.]2[.]3[.]4</td>
+<td>Server contacted by victim</td>
+</tr>
+<tr>
+<td>SHA256 (pcap)</td>
+<td>287d6dee90cfef71f98a97c42e30444608de2cf59d2f7392a0a6df8dbbc8274b</td>
+<td>Hash of the analysed capture file</td>
+</tr>
+</tbody>
+</table>
+<h2>8. MITRE ATT&amp;CK (optional)</h2>
+<ul>
+<li>No technique confirmed from this capture (no file download was shown in the HTTP evidence).</li>
+</ul>
+<h2>9. Recommendations</h2>
+<ul>
+<li>Isolate the affected host from the network</li>
+<li>Block the IOCs above at the firewall and DNS</li>
+<li>Reset the credentials of the user account involved</li>
+<li>Scan the host for persistence and reimage it if compromise is confirmed</li>
+</ul>
+<h2>10. Lessons learned</h2>
+<ul>
+<li>Command-line extraction of DHCP, Kerberos, HTTP, TLS and DNS data speeds up host identification</li>
+<li>Encrypted (HTTPS) traffic hides file contents, so domains, timing and server names become the main evidence</li>
+<li>Findings marked "verify" were detected automatically and must be confirmed against the evidence files</li>
+</ul></body></html>

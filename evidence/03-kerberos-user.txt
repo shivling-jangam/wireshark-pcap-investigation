@@ -1,0 +1,5 @@
+# Kerberos user accounts (computer accounts ending in $ removed)
+   7 "10.10.1.10","bdiaz","NATUREFORCE.COM"
+   2 "10.10.1.128","bdiaz","NATUREFORCE.COM"
+   2 "10.10.1.128","bdiaz","NATUREFORCE"
+   1 ip.src,kerberos.CNameString,kerberos.realm
