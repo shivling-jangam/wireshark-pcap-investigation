@@ -23,3 +23,11 @@ streamlit run app.py
 
 ## Safety
 The pcap is not included. All indicators are defanged.
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
